@@ -1,0 +1,18 @@
+# secrets and local state
+.env
+*.pem
+*.key
+.claude/settings.local.json
+
+# data never goes in git; it is named in data/MANIFEST.jsonl
+data/*
+!data/MANIFEST.jsonl
+!data/.gitkeep
+
+# environments are rebuilt from the lock file
+env/*
+!env/*.lock
+!env/.gitkeep
+
+__pycache__/
+.ipynb_checkpoints/

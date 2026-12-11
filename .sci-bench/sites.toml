@@ -1,0 +1,31 @@
+# Every value is a placeholder until the smoke tests fill it in (docs/lane-b/KB08).
+# No keys, passwords or tokens in this file.
+
+[site.wehi]
+ssh_host = "FILL-IN"                # a nickname from your own ~/.ssh/config
+scheduler = "slurm"
+compute_has_internet = false        # confirm with smoke test S6
+fetch_on = "login"                  # login | transfer-node
+heavy_kernel_threshold_gb = 4
+
+[[site.wehi.area]]
+name = "scratch"
+path = "FILL-IN"                    # workshop material gives /vast/scratch/users/<you>; confirm with S7
+role = "work"
+purge = "FILL-IN"
+backed_up = false
+
+[[site.wehi.area]]
+name = "projects"
+path = "FILL-IN"
+role = "keep"
+
+[[site.wehi.area]]
+name = "retrieve"
+path = "FILL-IN"
+role = "retrieve"
+
+[[site.wehi.area]]
+name = "identified"
+path = "FILL-IN"
+role = "closed"
